@@ -34,13 +34,6 @@
   .mono{font-family:"IBM Plex Mono",monospace}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 
-  /* ---------- Title block bar (like an engineering drawing sheet) ---------- */
-  .titleblock{background:var(--navy);color:#dbe4f5}
-  .titleblock .wrap{display:flex;flex-wrap:wrap;gap:0;padding-top:0;padding-bottom:0}
-  .tb-cell{padding:10px 16px 10px 0;margin-right:16px;border-right:1px solid rgba(255,255,255,.18);font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.04em}
-  .tb-cell:last-child{border-right:none}
-  .tb-cell b{display:block;color:#fff;font-size:.82rem;letter-spacing:.02em}
-  .tb-cell span{color:#9db1d6;text-transform:uppercase;font-size:.62rem;letter-spacing:.12em}
   nav.top{display:flex;gap:6px;flex-wrap:wrap;padding:14px 0}
   nav.top a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;padding:8px 12px;border-radius:6px}
   nav.top a:hover{background:var(--chip)}
@@ -181,24 +174,12 @@
   @media (max-width:560px){
     .grid{grid-template-columns:1fr}
     .form-grid{grid-template-columns:1fr}
-    .tb-cell{padding-right:10px;margin-right:10px}
     section{padding-top:42px}
     .modal dl{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body>
-
-<div class="titleblock" aria-hidden="true">
-  <div class="wrap">
-    <div class="tb-cell"><span>Drawn by</span><b>Richard</b></div>
-    <div class="tb-cell"><span>Title</span><b>Engineering Portfolio</b></div>
-    <div class="tb-cell"><span>Institution</span><b>University of Staffordshire</b></div>
-    <div class="tb-cell"><span>Course</span><b>BEng (Hons) Aeronautical Eng.</b></div>
-    <div class="tb-cell"><span>Sheet</span><b>1 of 1</b></div>
-    <div class="tb-cell"><span>Scale</span><b>NTS</b></div>
-  </div>
-</div>
 
 <div class="wrap">
   <nav class="top" aria-label="Page sections">
